@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🌐 Almas Bagwan – Personal Portfolio
 
-## Getting Started
+<p align="center">
+  <a href="https://almaasportfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-blue?style=for-the-badge" alt="Live Portfolio"/>
+  </a>
+</p>
 
-First, run the development server:
+Welcome to my personal portfolio website! This project showcases my technical skills, projects, education, experience, and professional journey as an aspiring Software Developer.
+
+🌐 **Live Portfolio:** [https://almaasportfolio.netlify.app/](https://almaasportfolio.netlify.app/)
+
+## 📌 About the Project
+
+This portfolio website is designed to present my profile and development work in a simple, professional, and user-friendly way.
+
+It provides visitors with an overview of my technical background, projects, skills, and contact information.
+
+## ✨ Features
+
+- Personal introduction and profile
+- About Me section
+- Technical skills showcase
+- Education details
+- Internship and experience information
+- Projects with descriptions
+- Resume access
+- Contact information and social links
+- Responsive design for different screen sizes
+- Easy navigation between sections
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js (if used in this project)
+- Responsive Web Design
+- Netlify for deployment
+
+## 🖥️ Portfolio Preview
+
+**Live Website:** [Visit My Portfolio](https://almaasportfolio.netlify.app/)
+
+Add your actual website screenshot here:
+
+![Portfolio Preview](screenshots/portfolio-preview.png)
+
+## 📂 Project Structure
+
+```text
+Portfolio/
+│
+├── public/
+│   ├── assets/
+│   └── resume/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   └── index.css
+│
+├── package.json
+└── README.md
+```
+
+*Note: Update this structure to match your actual project folders.*
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the local URL shown in your terminal to view the website.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🎯 Project Objectives
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Build a professional online presence.
+- Showcase frontend development skills.
+- Present projects and technical experience.
+- Practice responsive web development.
+- Create an accessible platform for recruiters and visitors.
 
-## Learn More
+## 👩‍💻 Developer
 
-To learn more about Next.js, take a look at the following resources:
+**Almas Bagwan**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Aspiring Software Developer | Frontend Developer | Data Analytics Learner
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Portfolio: [almaasportfolio.netlify.app](https://almaasportfolio.netlify.app/)
+- GitHub: [Almas-18](https://github.com/Almas-18)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<p align="center">
+  Made with ❤️ by Almas Bagwan
+</p>
